@@ -858,9 +858,3 @@ We acknowledge the use of the publicly available anonymized bank transaction dat
 We also acknowledge the research and development contributions of the Department of Artificial Intelligence and Machine Learning and the Department of Computer Science and Engineering, Saveetha Engineering College.
 
 ---
-
-\<p align="center">   \<strong>FinanceKit AI+\</strong> \</p>
-
-\<p align="center">   Turning Financial Transactions into Reliable Financial Intelligence. \</p>
-
-\<p align="center">   \<em>Accuracy in Data. Intelligence in Analysis. Trust in Every Report.\</em> \</p>

@@ -1,4 +1,4 @@
-# FinanceKit AI+: A Stage-Wise Evaluated and Grounded Framework for Automated Bank-Statement Analysis and Personal Financial Intelligence
+# FinanceKit AI+: An Integrated Computational Intelligence Framework for Heterogeneous Financial Document Processing, Transaction Analytics, and Grounded Automated Reporting
 
 ---
 
